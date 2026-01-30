@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Delizio Restaurant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+<style>
+
+/* ================= FULL WIDTH FIX ================= */
+
+section{
+  width:100%;
+  padding:80px 40px;
+}
+
+/* ================= FEATURED GRID ================= */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0,1fr));
+  gap:30px;
+  width:100%;
+}
+
+/* ================= FEATURED CARD ================= */
+
+.card{
+  background:linear-gradient(135deg,#1a1a1a,#252525);
+  border-radius:16px;
+  border:2px solid #ff6b35;
+  padding:50px 30px;
+  text-align:center;
+  transition:.4s;
+  position:relative;
+  overflow:hidden;
+}
+
+.card::before{
+  content:'';
+  position:absolute;
+  top:0;
+  left:-100%;
+  width:100%;
+  height:100%;
+  background:rgba(255,107,53,0.1);
+  transition:left 0.4s ease;
+  z-index:-1;
+}
+
+.card:hover::before{
+  left:0;
+}
+
+.card h3{
+  color:#ff6b35;
+  font-size:26px;
+  margin-bottom:15px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.card p{
+  color:#ccc;
+  font-size:15px;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+.card .featured-desc{
+  color:#aaa;
+  font-size:13px;
+  line-height:1.8;
+  font-style:italic;
+}
+
+.card-emoji{
+  font-size:40px;
+  margin-bottom:15px;
+  display:block;
+}
+
+/* ================= HOVER ================= */
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 25px 45px rgba(255,107,53,.35);
+  border-color:#ff8c5a;
+}
+
+.card:hover h3{
+  color:#ff8c5a;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+  .cards{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .cards{
+    grid-template-columns:1fr;
+  }
+
+  section{
+    padding:60px 20px;
+  }
+
+  .card{
+    padding:40px 25px;
+  }
+
+  .card h3{
+    font-size:22px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Delizio</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="hero" style="background-image:url('frontbg.jpg.jpg');">
+<div class="hero-text">
+<h1 id="quote">Every Bite Tells a Story of Excellence</h1>
+<p id="tagline">Where Passion Meets Flavor, and Memories Are Made</p>
+
+<div style="margin-top:30px;font-size:14px;color:#ff6b35;letter-spacing:1px;font-weight:600;">
+✦ Award-Winning Cuisine ✦ Premium Ingredients ✦ Unforgettable Experience ✦
+</div>
+</div>
+</div>
+
+<!-- ================= FEATURED SECTION ================= -->
+
+<section>
+
+<h2 style="text-align:center;color:#ff6b35;margin-bottom:60px;">
+  Featured Dishes 
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Signature Pizza</h3>
+<p>Fresh mozzarella, basil, and premium Italian sauce</p>
+<p class="featured-desc">Hand-tossed crust perfection with ingredients imported straight from Italy. Each slice is a golden promise of tradition and taste.</p>
+</div>
+
+<div class="card">
+<h3>Handmade Pasta</h3>
+<p>Creamy sauces with fresh ingredients daily</p>
+<p class="featured-desc">Rolled fresh every morning. Our pasta is a labor of love, cooked al dente and dressed in silky sauces that sing with flavor and sophistication.</p>
+</div>
+
+<div class="card">
+<h3>Gourmet Burger</h3>
+<p>Premium beef with artisan toppings</p>
+<p class="featured-desc">Juicy, charred perfection. Stacked high with gourmet toppings and served on toasted artisan buns that elevate every bite to an art form.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>© 2026 Delizio Restaurant</footer>
+
+</body>
+</html>

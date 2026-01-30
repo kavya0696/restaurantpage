@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Image Test</title>
+  <style>body{background:#111;color:#eee;font-family:Segoe UI,Arial;padding:40px} img{max-width:100%;height:auto;border:4px solid #ff6b35;border-radius:8px}</style>
+</head>
+<body>
+  <h2>Image load test</h2>
+  <p>If the image below loads, the remote URL is reachable. Open the browser console to see load/error events.</p>
+  <img id="testImg" src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=800&h=600&fit=crop" alt="Test Pizza">
+  <pre id="log" style="background:#000;padding:12px;border-radius:6px;margin-top:20px;color:#0f0">Console output will appear here</pre>
+  <script>
+    const img = document.getElementById('testImg');
+    const log = document.getElementById('log');
+    function write(msg){ console.log(msg); log.textContent += msg + '\n'; }
+    img.addEventListener('load', ()=> write('Image loaded successfully: ' + img.src));
+    img.addEventListener('error', ()=> write('Image failed to load: ' + img.src));
+    // Also log document protocol
+    write('Document protocol: ' + window.location.protocol);
+  </script>
+</body>
+</html>

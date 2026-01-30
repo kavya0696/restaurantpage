@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Menu - Delizio Restaurant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* ================= GLOBAL ================= */
+
+body.menu-page{
+  background: linear-gradient(135deg,#0a0a0a,#1a1a1a,#0f1419,#1a0f0f);
+  background-attachment: fixed;
+}
+
+/* FORCE FULL WIDTH */
+section{
+  width:100%;
+  padding:80px 40px;
+}
+
+/* ================= CATEGORY TITLE ================= */
+
+.menu-section h3{
+  text-align:left;
+  font-size:28px;
+  color:#ff6b35;
+  margin-bottom:30px;
+  padding-left:20px;
+  border-left:4px solid #ff6b35;
+}
+
+.menu-section{
+  margin-bottom:80px;
+}
+
+/* ================= GRID FIX ================= */
+
+.menu-cards{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0,1fr));
+  gap:30px;
+  width:100%;
+}
+
+/* ================= CARD ================= */
+
+.menu-card-item{
+  background:linear-gradient(135deg,#1a1a1a,#252525);
+  border-radius:16px;
+  border:2px solid #ff6b35;
+  overflow:hidden;
+  transition:.4s;
+  display:flex;
+  flex-direction:column;
+}
+
+.menu-card-item img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-bottom:2px solid #ff6b35;
+}
+
+.menu-card-content{
+  padding:26px;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+
+.menu-card-item h4{
+  font-size:22px;
+  color:#ff6b35;
+  margin-bottom:10px;
+  font-weight:700;
+}
+
+.description{
+  color:#bbb;
+  font-size:14px;
+  line-height:1.6;
+  flex-grow:1;
+}
+
+.price{
+  margin-top:18px;
+  font-size:28px;
+  color:#ff6b35;
+  text-align:center;
+  border-top:1px solid #333;
+  padding-top:15px;
+}
+
+/* ================= HOVER ================= */
+
+.menu-card-item:hover{
+  transform:translateY(-10px);
+  box-shadow:0 25px 45px rgba(255,107,53,.35);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+  .menu-cards{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .menu-cards{
+    grid-template-columns:1fr;
+  }
+
+  section{
+    padding:60px 20px;
+  }
+}
+
+</style>
+</head>
+
+<body class="menu-page">
+
+<header>
+  <div class="logo">Delizio</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section>
+
+<h2 style="color:#ff6b35;text-align:center;margin-bottom:60px;">
+✨ Dive Into Delizio ✨
+</h2>
+
+<!-- ================= PIZZAS ================= -->
+
+<div class="menu-section">
+<h3>🍕 PIZZAS</h3>
+
+<div class="menu-cards">
+
+<div class="menu-card-item">
+<img src="pizza1.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Margherita Pizza</h4>
+<p class="description">A timeless Italian masterpiece. Fresh mozzarella melts into every bite, vibrant basil whispers of garden freshness, while our slow-roasted tomato sauce dances on a golden, hand-tossed crust. Pure elegance on a plate.</p>
+<div class="price">₹450</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="pizza2.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Pepperoni Delight</h4>
+<p class="description">Indulge in smoky, paper-thin pepperoni that curls to perfection. Layered with creamy mozzarella and our signature San Marzano tomato blend, baked until the edges crisp and bubble with irresistible flavor.</p>
+<div class="price">₹520</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="pizza3.jpg.jpeg">
+<div class="menu-card-content">
+<h4>BBQ Chicken Pizza</h4>
+<p class="description">Smoky barbecue meets gourmet comfort. Tender grilled chicken, caramelized onions with hints of sweetness, and a tangy BBQ glaze topped with sharp cheddar. A harmonious blend of sweet, smoky, and savory.</p>
+<div class="price">₹580</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="pizza4.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Veggie Supreme</h4>
+<p class="description">A vibrant celebration of garden bounty. Bell peppers, earthy mushrooms, briny olives, and fresh spinach create a colorful mosaic on our thin, whole wheat crust. Nutritious, delicious, and utterly satisfying.</p>
+<div class="price">₹420</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ================= PASTAS ================= -->
+
+<div class="menu-section">
+<h3>🍝 PASTAS</h3>
+
+<div class="menu-cards">
+
+<div class="menu-card-item">
+<img src="pasta1.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Fettuccine Carbonara</h4>
+<p class="description">A Roman treasure reimagined. Silky fettuccine embraced in a luxurious cream sauce, studded with crispy pancetta, enriched with golden egg yolk, and finished with aged Pecorino Romano. Pure, unadulterated comfort.</p>
+<div class="price">₹480</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="pasta2.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Penne Arrabbiata</h4>
+<p class="description">Fire meets passion. Penne tubes catch a zesty tomato sauce infused with garlic and fiery red chili peppers. Minimal ingredients, maximum flavor—a bold, authentic Italian classic that tingles the palate.</p>
+<div class="price">₹420</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="pasta3.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Lasagna Bolognese</h4>
+<p class="description">Layers of pure indulgence. Tender pasta sheets alternate with rich meat ragù simmered for hours, creamy béchamel sauce, and melted mozzarella. A warming embrace of Italian tradition in every forkful.</p>
+<div class="price">₹520</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ================= BURGERS ================= -->
+
+<div class="menu-section">
+<h3>🍔 BURGERS</h3>
+
+<div class="menu-cards">
+
+<div class="menu-card-item">
+<img src="burger1.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Gourmet Beef Burger</h4>
+<p class="description">A symphony of flavors. Prime beef patty seared to perfection, crowned with aged cheddar that melts into golden streams, and caramelized onions with sweet, deep complexity. Gourmet excellence between two toasted buns.</p>
+<div class="price">₹480</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="burger2.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Classic Chicken Burger</h4>
+<p class="description">Crispy on the outside, tender within. Golden-fried chicken breast paired with fresh, crisp lettuce, ripe tomato slices, and cool ranch sauce. A timeless favorite that never goes out of style.</p>
+<div class="price">₹380</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="burger3.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Grill Master Burger</h4>
+<p class="description">Double the beef, double the bliss. Two succulent patties stacked with crispy bacon, smooth Swiss cheese, and tangy pickles. A towering monument to burger perfection for the truly fearless foodie.</p>
+<div class="price">₹580</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ================= DESSERTS ================= -->
+
+<div class="menu-section">
+<h3>🍰 DESSERTS</h3>
+
+<div class="menu-cards">
+
+<div class="menu-card-item">
+<img src="des1.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Chocolate Lava Cake</h4>
+<p class="description">A moment of pure bliss. Warm, decadent chocolate cake with a molten center that flows like silk. Served with vanilla ice cream that melts into the warm chocolate, creating an unforgettable experience.</p>
+<div class="price">₹280</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="des2.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Tiramisu</h4>
+<p class="description">The taste of Italy's sweet soul. Layers of coffee-soaked ladyfingers, mascarpone cream whisked to cloud-like perfection, and a dusting of cocoa powder. Delicate, sophisticated, utterly divine.</p>
+<div class="price">₹320</div>
+</div>
+</div>
+
+<div class="menu-card-item">
+<img src="des3.jpg.jpeg">
+<div class="menu-card-content">
+<h4>Cheesecake Bliss</h4>
+<p class="description">New York elegance meets berry perfection. Creamy, dense cheesecake resting on a buttery graham cracker crust, crowned with fresh berry compote. A slice of pure indulgence that melts on your tongue.</p>
+<div class="price">₹350</div>
+</div>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<footer>© 2026 Delizio Restaurant</footer>
+
+</body>
+</html>
